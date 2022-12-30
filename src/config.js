@@ -11,7 +11,94 @@ exports.TEST = false;
 exports.USER_LIKE = { id: "user id", name: "user name" };
 exports.USER_ADD = { id: "25143759", name: "YEAR OF THE BROWNS" };
 
-// ESPN FF API
-exports.LEAGUE_ID = 1319621;
-exports.S2 = "AEB%2BMtUHrW5g9mLi7X93SjZaVgoqzzOEE43fwKeYLJw0ocBKCiiCNdPIEw3aTcHTJXTXCTAIHeRW6r%2FTi0e%2FAF%2Bd0JTKo%2F4lTU%2FgtP7DEiIaxRW6vDRA3gzhsn%2FvnxLCUOVlfnvMX01%2FP8G7HExkanoZmZgpZTmQqxjLubHTPF25lRLYcQ6%2Bk7GifL8LOm6mCjozoadNSnpKTsorW9x8WEHOK5qYHQ1DTlFfIJM5PDrbcS6%2FVA7NZSXRz9Zkj027OHqPwhb%2FQseI085HU779XQcu";
-exports.SWID = "{127CF6D0-B693-4452-B7C5-03770D9C2F9B}";
+exports.NFL_TEAMS = ['cardinals',
+                    'falcons',
+                    'ravens',
+                    'bills',
+                    'panthers',
+                    'bears',
+                    'bengals',
+                    'browns',
+                    'cowboys',
+                    'broncos',
+                    'lions',
+                    'packers',
+                    'texans',
+                    'colts',
+                    'jaguars',
+                    'chiefs',
+                    'dolphins',
+                    'vikings',
+                    'patriots',
+                    'saints',
+                    'giants',
+                    'jets',
+                    'raiders',
+                    'eagles',
+                    'steelers',
+                    'chargers',
+                    '49ers',
+                    'seahawks',
+                    'rams',
+                    'buccaneers',
+                    'titans',
+                    'commanders'
+                    ];
+
+    exports.NBA_TEAMS = ['celtics',
+                    'nets',
+                    'knicks',
+                    '76ers',
+                    'raptors',
+                    'warriors',
+                    'clippers',
+                    'lakers',
+                    'suns',
+                    'kings',
+                    'bulls',
+                    'cavaliers',
+                    'pistons',
+                    'pacers',
+                    'bucks',
+                    'mavericks',
+                    'rockets',
+                    'grizzlies',
+                    'hornets',
+                    'spurs',
+                    'hawks',
+                    'pelicans',
+                    'heat',
+                    'magic',
+                    'wizards',
+                    'nuggets',
+                    'timberwolves',
+                    'thunder',
+                    'trail blazers',
+                    'jazz'
+                    ];
+
+exports.ABBREV_NFL_TEAMS = {'cards' : 'cardinals',
+                            'pack' : 'packers',
+                            'jags' : 'jaguars',
+                            'pats' : 'patriots',
+                            'niners' : '49ers',
+                            'bucs' : 'buccaneers'};
+
+exports.ABBREV_NBA_TEAMS = {'cavs' : 'cavaliers',
+                            'mavs' : 'mavericks',
+                            'sixers' : '76ers',
+                            'wiz' : 'wizards',
+                            'blazers' : 'trail blazers',
+                            'wolves' : 'timeberwolves',
+                            'twolves' : 'timberwolves',
+                            'grizz' : 'grizzlies',
+                            'clips' : 'clippers',
+                            'raps' : 'raptors',
+                            'pels' : 'pelicans'};
+
+exports.SPORTSBOOKS = {'fanduel' : 'fanduel',
+                    'draftkings' : 'draftkings',
+                    'betmgm' : 'betmgm',
+                    'pointsbet' : 'pointsbetus',
+                    'betrivers' : 'betrivers',
+                    'barstool' : 'barstool'};
